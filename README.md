@@ -44,7 +44,7 @@ Sebagai developer, ini adalah beberapa bahasa dan teknologi yang saya kuasai dan
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=god1mas&show_icons=true&theme=radium&hide_border=true" alt="Dimas's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=god1mas&show_icons=true&theme=radium&hide_border=true&v=1" alt="Dimas's GitHub Stats" />
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=god1mas&theme=radium&hide_border=true" alt="Dimas's Streak" />
 </div>
