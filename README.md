@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,55:164E63,100:047857&text=Dimas%20Abdus%20Syukur&fontSize=43&fontColor=F0F6FC&fontAlignY=36&desc=Informatics%20Student%20%7C%20Developer%20%7C%20Vibe%20Coder&descSize=16&descAlignY=58" alt="Dimas Abdus Syukur — Developer" />
 
@@ -138,7 +138,7 @@ Beberapa project pilihan dari eksplorasi teknologi, perkuliahan, dan pengembanga
 
 <img width="75%" src="https://streak-stats.demolab.com?user=god1mas&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2DD4BF&fire=34D399&currStreakLabel=2DD4BF" alt="GitHub contribution streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=god1mas&bg_color=0d1117&color=2dd4bf&line=34d399&point=c9d1d9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://gitshine.com/graph?username=god1mas&bg_color=0d1117&color=2dd4bf&line=34d399&point=c9d1d9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -160,3 +160,4 @@ Terbuka untuk kolaborasi, diskusi teknologi, dan kesempatan magang developer.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0D1117,55:164E63,100:047857" alt="Footer" />
 
 </div>
+
